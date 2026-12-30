@@ -30,4 +30,5 @@ Reviewing `data/adapted.csv` after Adaptive Data ran showed that the generated `
 Small FAQ and small keyword-based test set. Answers can be wrong; check the Unstop listing.
 
 ## Links
-TODO: live app, demo video.
+- Live app: https://campus-desk-rishwanth.streamlit.app/
+- Demo video: TODO
