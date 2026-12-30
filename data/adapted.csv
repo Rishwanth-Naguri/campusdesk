@@ -1,0 +1,233 @@
+question,answer,enhanced_prompt,enhanced_completion
+When does registration close?,"December 31, 2026 at 9:12 PM IST.",,"Could you clarify **which event, service, or platform** you're asking about? Registration deadlines vary widely depending on the context (e.g., a conference, university course, voting, a webinar, or a specific app). Let me know, and I'll help you find the exact date! 😊"
+Where do I register and submit?,"On Unstop, on the Build with Adaption listing.",,"Could you clarify **what you're trying to register or submit**? For example:  
+- A conference, journal, or academic paper?  
+- A business, trademark, or legal document?  
+- A job application, grant proposal, or competition entry?  
+- A software project, domain name, or online service?  
+
+Let me know your specific context, and I'll provide tailored steps! 😊"
+What is the cash prize?,$100 for the best overall deployed project.,,"Could you clarify **which specific event, competition, lottery, or program** you are referring to?
+
+Cash prizes vary widely depending on the context. For example:
+*   **Lotteries:** Powerball or Mega Millions jackpots change with every drawing.
+*   **Sports:** The prize money for the Super Bowl, FIFA World Cup, or the Olympics differs by year and placement.
+*   **Academic/Science Awards:** The Nobel Prize, Turing Award, or Breakthrough Prize have specific fixed amounts.
+*   **TV Shows/Game Shows:** Amounts depend on the specific show and how far a contestant progresses.
+
+Once you provide the name of the event or award, I can give you the exact current or historical cash prize details."
+When are prizes released?,Within 7 days after the event concludes.,,"The timing for when prizes are released depends entirely on the specific **contest, lottery, game, or event** you are referring to, as there is no universal schedule.
+
+To give you an accurate answer, could you please specify:
+*   **The name of the contest or lottery** (e.g., Powerball, a specific video game event, a company sweepstakes)?
+*   **The platform or organization** hosting it?
+*   **Your location** (since laws and schedules vary by region)?
+
+Generally, here are a few common scenarios:
+*   **Lotteries**: Prizes are usually available immediately after the drawing is verified, but large jackpots may require a claim period or annuity setup.
+*   **Online Giveaways/Sweepstakes**: Winners are typically notified via email within a few days to weeks after the entry deadline, with prizes shipped shortly after verification.
+*   **Video Games/Esports**: In-game rewards often drop immediately upon completion of a challenge, while tournament cash prizes are distributed after official results are finalized.
+*   **Awards Shows**: Physical awards (like Oscars or Grammys) are presented during the ceremony, while monetary grants associated with them may follow later.
+
+Once you provide more details, I can help you find the specific release date or rules!"
+What is the Build with Adaption Hack Sprint?,"A post-workshop online hackathon hosted by Adaption with Google Student Ambassador India and GDG on Campus IIMT, Meerut.",,"The **Build with Adaption Hack Sprint** is a specialized hackathon event organized by **Adaption**, a company focused on providing AI-powered tools for software development, testing, and quality assurance (specifically known for its autonomous testing capabilities).
+
+These events are typically designed to bring together developers, QA engineers, data scientists, and product innovators to solve real-world challenges in software delivery using Adaption's platform. The core objectives of such a sprint usually include:
+
+*   **Accelerating Innovation**: Participants use Adaption's AI tools to build prototypes, automate complex testing scenarios, or create new integrations that improve the software development lifecycle (SDLC).
+*   **Community Engagement**: It serves as a way for Adaption to engage with the developer community, gather feedback on their API and platform features, and showcase practical use cases of their technology.
+*   **Problem Solving**: Teams often compete to address specific prompts, such as reducing flaky tests, optimizing test coverage using generative AI, or integrating autonomous testing into CI/CD pipelines more efficiently.
+
+Participants generally work over a short, intensive period (often 24 to 48 hours) to develop their solutions, with winners frequently receiving prizes, recognition, or opportunities for further collaboration with the Adaption team. These sprints highlight the shifting landscape of software testing, emphasizing how AI can reduce manual effort and increase release velocity.
+
+**In summary**, the Build with Adaption Hack Sprint is a competitive, time-bound development event where participants leverage Adaption's AI-driven testing platform to create innovative solutions for modern software quality challenges."
+What must the README explain?,"Which Adaption APIs or models were used, how they power the workflow and why they were chosen.",,"A **README** file is the first thing people see when they visit a project repository. Its primary goal is to answer the question: *""What is this, and how do I use it?""*
+
+While specific needs vary by project type, a high-quality README should generally explain the following core elements:
+
+### 1. Project Identity (The ""What"" and ""Why"")
+*   **Project Title & Description**: A clear, concise summary of what the project does. Avoid jargon; explain it as if speaking to a new user.
+*   **Problem Statement**: What problem does this solve? Why was it built?
+*   **Key Features**: A bulleted list of the main capabilities or unique selling points.
+*   **Visuals**: Screenshots, GIFs, or diagrams demonstrating the project in action. Visuals often convey more than paragraphs of text.
+
+### 2. Getting Started (The ""How"")
+*   **Prerequisites**: List any software, libraries, API keys, or environment versions needed before installation (e.g., ""Requires Node.js v18+"", ""Python 3.9+"").
+*   **Installation Instructions**: Step-by-step commands to install the project locally (e.g., `git clone`, `npm install`, `pip install`).
+*   **Usage Examples**: Concrete code snippets or command-line examples showing how to run the project and perform basic tasks.
+*   **Configuration**: Explain any environment variables, config files, or settings that need to be adjusted.
+
+### 3. Development & Contribution (The ""Who"" and ""Where"")
+*   **Testing**: How to run the test suite (e.g., `npm test`, `pytest`).
+*   **Deployment**: Brief instructions on how to build or deploy the project to production.
+*   **Contributing Guidelines**: How others can help. Include links to a `CONTRIBUTING.md` file if one exists, covering code style, pull request processes, and issue reporting.
+*   **Code of Conduct**: A link to the project's code of conduct to ensure a welcoming environment.
+
+### 4. Legal & Support Context
+*   **License**: Clearly state the license (e.g., MIT, GPL, Apache 2.0) so users know their rights regarding usage and modification.
+*   **Authors/Maintainers**: Who built this? Include contact info or links to profiles.
+*   **Acknowledgments**: Credit third-party libraries, tutorials, or inspiration sources.
+*   **Support/Contact**: How to get help if something goes wrong (e.g., ""Open an issue,"" ""Join our Discord,"" or an email address).
+
+### Summary Checklist
+If a user lands on your page, they should be able to answer these three questions within 30 seconds:
+1.  **What is this?**
+2.  **How do I try it out?**
+3.  **How do I contribute or get help?**
+
+A well-structured README reduces friction for new users, encourages contributions, and serves as the primary documentation hub for your project."
+Who do I contact with questions?,Email gdg@iimtindia.net or post in the Unstop Discussions tab.,,"Since I don't know the specific context of your question (e.g., are you asking about a product, a service, a website, or an event?), here are the best ways to find the right contact:
+
+1.  **If you are asking about me (the AI):**
+    *   You can continue asking me questions right here! I can help with information, analysis, writing, coding, and more.
+    *   If you are experiencing technical issues with the platform you are using to access me, please check the **""Help,"" ""Support,""** or **""Contact Us""** links usually found in the website footer or settings menu of the specific app or website you are on.
+
+2.  **If you are asking about a specific company or service:**
+    *   **Check their Website:** Look for a ""Contact Us,"" ""Support,"" or ""Help Center"" page.
+    *   **Check Documentation/Emails:** If you received a confirmation email or have a user manual, contact details are often listed there.
+    *   **Social Media:** Many companies respond to direct messages on platforms like X (Twitter), LinkedIn, or Facebook.
+
+**If you tell me specifically what you have a question about, I can try to find the direct contact information or answer the question for you immediately!**"
+Is there a certificate?,"Yes, an official certificate from Adaption for all qualifying project submissions.",,"Could you clarify **what kind of certificate** you're asking about? For example:  
+- A course completion certificate (e.g., from an online learning platform)?  
+- A professional certification (e.g., PMP, AWS, Google Analytics)?  
+- A document verification certificate (e.g., for identity, birth, or business registration)?  
+- Something else entirely?  
+
+Let me know your context, and I'll provide specific guidance! 😊"
+What credits do participants get?,"$500 in Adaption AI credits, activated by signing up through the community referral link.",,"Could you clarify which program, event, or platform you're referring to? The type of credits participants receive (e.g., continuing education units, certification points, currency, or rewards) varies depending on the context. For example:  
+- **Professional workshops** might offer CEUs (Continuing Education Units).  
+- **Online courses** could provide certificates or digital badges.  
+- **Loyalty programs** may award points redeemable for discounts.  
+- **Research studies** sometimes give monetary compensation or course credit.  
+
+Let me know your specific scenario, and I'll provide a tailored answer! 😊"
+What must the GitHub repository include?,"It must be public, with clear setup instructions, a .env.example file and no private API keys.",,"While specific requirements can vary depending on whether the repository is for a class assignment, an open-source project, or a professional portfolio, a well-structured GitHub repository should generally include the following essential components:
+
+### 1. Core Documentation
+*   **README.md**: This is the most critical file. It serves as the landing page and should include:
+    *   A clear title and description of the project.
+    *   Installation instructions (how to set up the environment).
+    *   Usage examples (code snippets or command-line examples).
+    *   Contribution guidelines (how others can help).
+    *   Badges (e.g., build status, license, version) if applicable.
+*   **LICENSE**: Clearly defines how others can use, modify, and distribute your code (e.g., MIT, Apache 2.0, GPL). Without this, the default copyright laws apply, which often restricts usage.
+*   **CONTRIBUTING.md** (Optional but recommended): Detailed rules for submitting pull requests, coding standards, and issue reporting procedures.
+
+### 2. Code Organization & Hygiene
+*   **Logical Directory Structure**: Code should be organized into folders (e.g., `src`, `tests`, `docs`, `assets`) rather than dumped in the root directory.
+*   **`.gitignore`**: A file specifying which files/folders Git should ignore (e.g., `node_modules`, `__pycache__`, `.env`, IDE settings). This prevents clutter and accidental commits of sensitive data or build artifacts.
+*   **Comments and Docstrings**: Code should be readable, with explanations for complex logic and documentation for functions/classes.
+
+### 3. Project Configuration
+*   **Dependency Files**: Files that allow others to reproduce your environment exactly (e.g., `package.json` for Node, `requirements.txt` or `pyproject.toml` for Python, `pom.xml` for Java).
+*   **Configuration Files**: Any necessary config files for linters, formatters, or build tools (e.g., `.eslintrc`, `setup.cfg`).
+
+### 4. Version Control Best Practices
+*   **Meaningful Commit History**: Commit messages should be descriptive (e.g., ""Fix login bug"" instead of ""update""). Avoid committing massive chunks of code in a single commit.
+*   **Branches**: Use branches for features or fixes rather than pushing everything directly to the `main` or `master` branch.
+*   **Releases/Tags**: If the project is stable, use GitHub Releases to tag specific versions (v1.0.0, etc.).
+
+### 5. Security (Crucial)
+*   **No Secrets**: Ensure **no** API keys, passwords, database credentials, or private tokens are committed to the repository. Use environment variables instead.
+*   **Security Policy**: For larger projects, a `SECURITY.md` file outlining how to report vulnerabilities is important.
+
+### Summary Checklist
+If you are submitting this for a specific **course assignment** or **job application**, always check the specific rubric or job description first, as they may require:
+*   Specific folder names.
+*   A demo video link in the README.
+*   Specific testing coverage reports.
+*   A live deployment link (e.g., Vercel, Heroku, GitHub Pages).
+
+Would you like a template for a specific type of project (e.g., a Python data science repo vs. a React web app)?"
+Who led the workshop?,"Bargav Jagatha, Member of Technical Staff at Adaption.",,"I don't have enough context to answer that question. Could you please specify **which workshop** you are referring to?
+
+If you can provide details such as:
+*   The topic or title of the workshop
+*   The date or location where it was held
+*   The organization that hosted it
+
+I would be happy to help you find the name of the leader!"
+What are the tracks?,Applied AI and AI Engineering.,,"Could you clarify which **tracks** you're referring to? The term can mean different things depending on the context:
+
+1. **Music**: Songs on an album or playlist (e.g., ""What are the tracks on Taylor Swift's latest album?"").
+2. **Railways**: Physical rails for trains.
+3. **Sports**: Running tracks, racing circuits (e.g., Formula 1 tracks), or athletic facilities.
+4. **Technology**: Data tracks on storage media (e.g., hard drives, vinyl records).
+5. **Wildlife**: Animal footprints or trails.
+6. **Projects/Work**: Task timelines or development paths (e.g., ""project tracks"").
+7. **Other**: Ski tracks, garden paths, etc.
+
+Let me know your specific context, and I'll provide a detailed answer! 🎵🚂🏃‍♂️"
+Who can take part?,Anyone. Participation is online and individual.,,"Could you clarify **which event, program, or activity** you're asking about? For example:  
+- A competition (e.g., sports, coding, art)?  
+- A government scheme or scholarship?  
+- A community initiative or volunteer opportunity?  
+- A specific conference, workshop, or online challenge?  
+
+Let me know the context, and I'll provide precise eligibility details! 😊"
+How long should the demo video be?,1 to 3 minutes.,,"The ideal length for a demo video depends entirely on its **purpose, audience, and platform**. Because attention spans are shrinking, the general rule is to keep it as short as possible while still proving your product's value.
+
+Here is a breakdown of recommended lengths based on the type of demo:
+
+### 1. The ""Teaser"" (Ads & Social Media)
+*   **Ideal Length:** **30 to 90 seconds**
+*   **Goal:** Grab attention, create curiosity, and drive awareness. 
+*   **Focus:** High-level value proposition. Don't show every button; show the ""Magic Moment"" (the primary problem your product solves).
+*   **Best for:** Homepage hero sections, Instagram, TikTok, LinkedIn, and email campaigns.
+
+### 2. The ""Product Explainer"" (The Standard Demo)
+*   **Ideal Length:** **1 to 3 minutes**
+*   **Goal:** Explain how the product works and convert interest into action.
+*   **Focus:** A logical flow: Problem $\rightarrow$ Solution $\rightarrow$ Key Features $\rightarrow$ Outcome. This is long enough to show a few core workflows but short enough to keep prospects engaged.
+*   **Best for:** ""How it Works"" pages, landing pages, and sales decks.
+
+### 3. The ""Deep Dive"" (Tutorials & Onboarding)
+*   **Ideal Length:** **5 to 10 minutes**
+*   **Goal:** Onboard new users or teach them how to use complex features.
+*   **Focus:** Step-by-step instructions. At this stage, the viewer *wants* detail because they are already a user or a highly qualified lead.
+*   **Best for:** Help centers, knowledge bases, and YouTube tutorials.
+
+### Key Factors to Consider
+*   **Audience:** Busy executives prefer videos under 2 minutes, while technical users will tolerate longer, detailed demonstrations.
+*   **Content Quality:** Always prioritize clarity and value over length. Cut the fluff!
+*   **One Goal Per Video:** Don't try to make one video that serves as both a 30-second teaser and a 10-minute tutorial. Create separate videos for different stages of the customer journey.
+
+### Pro Tips for Keeping It Concise
+1.  **The 10-Second Hook:** If you haven't shown the value or the ""wow"" factor in the first 10 seconds, people will drop off.
+2.  **Edit Out ""Dead Air"":** Remove loading screens, slow typing, or ""ums"" and ""ahs."" Use jump cuts to keep the pace snappy.
+3.  **Focus on Benefits, Not Features:** Instead of saying *""We have a cloud-based filing system""* (Feature), say *""Access your files from anywhere instantly""* (Benefit).
+4.  **Use Chapters/Timestamps:** If your video is longer than 3 minutes, provide timestamps so users can skip to the parts they care about.
+5.  **Test & Iterate:** Use analytics (like drop-off rates) to A/B test different video lengths and see what resonates best with your viewers.
+
+**Bottom line:** Aim for 1 to 2 minutes for most general use cases, unless complexity demands more. Always respect the viewer's time!"
+Is a live link needed?,"Yes, a live deployment such as Streamlit, Vercel, Render, Netlify or Hugging Face Spaces.",,"Whether a **live link** is needed depends entirely on your specific goal. Here's a quick breakdown:
+
+### ✅ **When a live link IS needed:**
+- **Testing functionality**: Verifying buttons, forms, APIs, or interactive elements work in real time.
+- **User acceptance testing (UAT)**: Stakeholders need to interact with the actual deployed version.
+- **SEO/indexing checks**: Search engines can only crawl live URLs.
+- **Performance monitoring**: Tools like Lighthouse or GTmetrix require a public URL.
+- **Sharing demos**: Clients or teammates need immediate access without local setup.
+
+### ❌ **When a live link is NOT needed:**
+- **Code review**: Static analysis or PR reviews often only need code snippets/repos.
+- **Design mockups**: Figma/Sketch links suffice for visual feedback.
+- **Local development**: Debugging can happen on `localhost`.
+- **Documentation**: Screenshots or recorded videos may replace live demos.
+- **Security-sensitive contexts**: Avoid exposing unfinished/unsecured builds publicly.
+
+### 🔍 Need more clarity?
+Tell me:
+1. What are you trying to achieve? (e.g., ""test a checkout flow,"" ""share a portfolio"")
+2. Who is the audience? (developers, clients, users?)
+3. Any constraints? (security, budget, timeline)
+
+I'll give you a tailored recommendation! 😊"
+When do project submissions close?,"December 31, 2026 at 11:59 PM IST.",,"To give you the correct deadline, I need a bit more context! Project submission dates vary widely depending on:
+
+*   **Which specific project** or competition are you referring to?
+*   **What organization, school, or platform** is hosting it?
+*   **What year or term** is this for?
+
+Once you provide the name of the project or the context, I can help you find the exact closing date."
