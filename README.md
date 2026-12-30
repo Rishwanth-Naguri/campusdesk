@@ -31,4 +31,4 @@ Small FAQ and small keyword-based test set. Answers can be wrong; check the Unst
 
 ## Links
 - Live app: https://campus-desk-rishwanth.streamlit.app/
-- Demo video: TODO
+- Demo video: https://drive.google.com/file/d/1gFtviPysC9ZIgJsrE8gLAg1_lZptLP-q/view?usp=sharing
